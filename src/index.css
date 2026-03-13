@@ -1,0 +1,21 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html {
+  scroll-behavior: smooth;
+  height: 400vh;
+}
+
+body {
+  background: #000;
+  color: #fff;
+  cursor: none;
+  overflow-x: hidden;
+  font-family: 'Courier New', monospace;
+  height: 400vh;
+}
+
+canvas { display: block; }
+
+::selection { background: rgba(255,255,255,0.15); color: #fff; }
+
+::-webkit-scrollbar { display: none; }
